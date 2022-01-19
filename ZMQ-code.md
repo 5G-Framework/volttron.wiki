@@ -24,3 +24,15 @@ At `volttron/volttron`, `volttron/volttron`
 ./platform/messaging/socket.py:64:        return zmq.Socket.__new__(cls, context, socket_type)
 ./platform/messaging/socket.py:74:    send_string.__doc__ = zmq.Socket.send_string.__doc__
 ```
+
+```
+./platform/vip/pubsubservice.py:46:import zmq
+./platform/vip/__init__.py:52:import zmq as _zmq
+./platform/vip/externalrpcservice.py:42:import zmq
+./platform/vip/zmq_connection.py:39:import zmq
+./platform/vip/routingservice.py:43:import zmq
+./platform/vip/router.py:46:import zmq
+./platform/main.py:67:import zmq
+./platform/messaging/socket.py:45:import zmq
+./platform/agent/base.py:47:import zmq
+```
