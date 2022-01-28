@@ -1,4 +1,4 @@
-# How to install Raspberry Pi OSusing Raspberry Pi Imager
+# How to install Raspberry Pi OS using Raspberry Pi Imager
 ```
 sudo apt install rpi-imager
 ```
