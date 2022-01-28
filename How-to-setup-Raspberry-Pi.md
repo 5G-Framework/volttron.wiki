@@ -1,0 +1,28 @@
+# How to install Raspberry Pi OSusing Raspberry Pi Imager
+```
+sudo apt install rpi-imager
+```
+Reference: https://www.raspberrypi.com/software/
+* Use this imager GUI, and make a boost up micro SD card
+
+# How to ssh into Raspberry Pi
+```
+sudo raspi-config
+```
+* Select the following three contents
+ - `3 Interface Options`
+ -  `P2 SSH`
+ - `Finish`
+
+Using the other machine
+```
+ssh <username>@<ipaddress>
+```
+
+1. Check the IP address using a router web page if using a home WiFi
+or
+2. Check the IP address directly using the Raspberry Pi
+```
+ifconfig
+```
+
