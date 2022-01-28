@@ -1,3 +1,5 @@
+# [Video about how to setup Rapsberry Pi and install OS](https://www.youtube.com/watch?v=7rcNjgVgc-I&t=608s&ab_channel=Wagner%27sTechTalk)
+
 # How to install Raspberry Pi OS using Raspberry Pi Imager
 ```
 sudo apt install rpi-imager
