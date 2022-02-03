@@ -41,6 +41,6 @@ zmq_connect(requester, "tcp://<host_ip>:<port>");
 ssh <your_user_name>@ssh.bnl.gov
 ````
 * Setup the port, so we can communicate via the BNL SSH gateways
-  (off-site: <off-site_ip>/<port> <-> gateway: <gateway_ip>/<port> <-> on-site: <on-site_ip>/<port>
+![](https://app.diagrams.net/#G10trdYDcdRorFK1028Z-pXJHWc-co-K8O)
 * add exception port to be opened for ZMQ (using `-L`  (hostport) option of SSH)
 (Reference: [https://www.bnl.gov/itd/unix/ssh/](https://www.bnl.gov/itd/unix/ssh/))
