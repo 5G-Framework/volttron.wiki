@@ -6,6 +6,7 @@ sudo apt install rpi-imager
 ```
 Reference: https://www.raspberrypi.com/software/
 * Use this imager GUI, and make a boost up micro SD card
+* Choose other OS -> 64 bit OS
 
 # How to ssh into Raspberry Pi
 ```
