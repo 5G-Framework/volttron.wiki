@@ -29,3 +29,20 @@ or
 ifconfig
 ```
 
+## SSH
+* Generate ssh keygen
+```
+ssh-keygen
+```
+* Setup the ssh in github using the key.
+
+## Update
+```
+sudo apt update
+sudo apt upgrade
+```
+
+* install emacs
+```
+sudo apt install emacs -y
+```
