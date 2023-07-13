@@ -46,3 +46,10 @@ sudo apt upgrade
 ```
 sudo apt install emacs -y
 ```
+
+* change color theme in emacs
+```
+M-x customize-themes
+```
+
+* Add .bash_aliases
