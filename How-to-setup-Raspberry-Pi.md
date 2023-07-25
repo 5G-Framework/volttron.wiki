@@ -8,6 +8,8 @@ Reference: https://www.raspberrypi.com/software/
 * Use this imager GUI, and make a boost up micro SD card
 * Choose other OS -> 64 bit OS
 
+* Make sure to register the device before using the BNL ethernet.
+
 # How to ssh into Raspberry Pi
 ```
 sudo raspi-config
